@@ -20,6 +20,7 @@ sudo swapon --show
 ```
 
 
+Install core software
 ```
 sudo apt update
 sudo apt install curl git zip unzip
