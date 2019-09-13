@@ -94,9 +94,17 @@ sudo service apache2 restart
 ```
 cd /var/www
 composer install
+composer require laravel/ui --dev
+
 composer require phpmailer/phpmailer
 composer require htmlmin/htmlmin
 ```
+
+
+
+
+
+Old Laravel 5.X
 
 ```
 php artisan make:auth
