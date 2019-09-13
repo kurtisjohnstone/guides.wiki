@@ -99,6 +99,10 @@ composer require htmlmin/htmlmin
 ```
 
 ```
+php artisan make:auth
+```
+
+```
 php artisan preset react
 npm install
 
