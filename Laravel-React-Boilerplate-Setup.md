@@ -74,12 +74,8 @@ sudo service apache2 restart
 ```
 cd /var/www
 composer install
-composer require troydavisson/phrets
 composer require phpmailer/phpmailer
-composer require tecnick.com/tcpdf
 composer require htmlmin/htmlmin
-
-composer require hisorange/browser-detect
 ```
 
 ```
