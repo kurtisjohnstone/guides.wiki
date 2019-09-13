@@ -19,6 +19,7 @@ sudo service mysql restart
 sudo mysql
 ```
 
+Add user for remote access
 ```
 CREATE USER 'user'@'%' IDENTIFIED BY 'password';
 GRANT ALL ON *.* TO 'user'@'%';
