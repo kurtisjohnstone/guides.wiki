@@ -101,7 +101,14 @@ composer require htmlmin/htmlmin
 ```
 
 ```
+php artisan preset none
+```
+```
 php artisan ui react --auth
+```
+_OR_
+```
+php artisan ui bootstrap --auth
 ```
 
 
