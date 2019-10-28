@@ -100,6 +100,9 @@ composer require phpmailer/phpmailer
 composer require htmlmin/htmlmin
 ```
 
+```
+php artisan ui react --auth
+```
 
 
 
