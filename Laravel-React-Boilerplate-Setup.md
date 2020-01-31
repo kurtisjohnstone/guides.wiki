@@ -58,6 +58,11 @@ sudo rm -rf html
 
 ```
 laravel new
+sudo chgrp -R www-data
+```
+
+Old permission way
+```
 sudo chmod -R 777 storage
 sudo chmod -R 777 bootstrap/cache
 ```
