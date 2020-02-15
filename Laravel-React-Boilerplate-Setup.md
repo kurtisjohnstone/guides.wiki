@@ -58,7 +58,8 @@ sudo rm -rf html
 
 ```
 laravel new
-sudo chgrp -R www-data
+sudo chmod 755 -R /var/www
+chmod -R o+w /var/www/storage
 ```
 
 Old permission way
