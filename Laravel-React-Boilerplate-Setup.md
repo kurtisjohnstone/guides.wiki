@@ -3,8 +3,7 @@ Set console to use UTF-8 encoding.
 
 Add Swapspace
 ```
-sudo fallocate -l 1G /swapfile
-sudo dd if=/dev/zero of=/swapfile bs=1024 count=1048576
+sudo fallocate -l 2G /swapfile
 sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
