@@ -97,7 +97,7 @@ cd /var/www
 composer install
 composer require laravel/ui --dev
 
-composer require phpmailer/phpmailer
+composer require artesaos/seotools
 composer require htmlmin/htmlmin
 ```
 
