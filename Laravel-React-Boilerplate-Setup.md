@@ -57,14 +57,10 @@ sudo rm -rf html
 
 ```
 laravel new
-sudo chmod 755 -R /var/www
-chmod -R o+w /var/www/storage
-```
-
-Old permission way
-```
-sudo chmod -R 777 storage
-sudo chmod -R 777 bootstrap/cache
+sudo usermod -a -G www-data $USER
+sudo chgrp -R www-data /var/www
+sudo chmod -R 775 /var/www/storage
+sudo setfacl -d -R -m u:$USER:rwx,g:www-data:rwx,o:rx /var/www
 ```
 
 Edit site config:
