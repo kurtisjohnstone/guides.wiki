@@ -8,7 +8,7 @@ php artisan make:seeder CampaignSeeder
 
 
 ```
-factory(App\User::class, 50)->create();
+factory(App\Campaign::class, 50)->create();
 ```
 
 Run the migration commands
