@@ -11,6 +11,8 @@ php artisan make:seeder CampaignSeeder
 factory(App\User::class, 50)->create();
 ```
 
+Run the migration commands
 ```
 composer dump-autoload
+php artisan migrate:fresh --seed
 ```
