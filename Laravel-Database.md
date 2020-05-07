@@ -1,4 +1,8 @@
 ```
+php artisan make:model Campaign --migration
+```
+
+```
 php artisan make:factory CampaignFactory
 ```
 
