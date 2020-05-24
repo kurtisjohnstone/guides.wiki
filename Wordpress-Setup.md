@@ -1,0 +1,46 @@
+Set console to use UTF-8 encoding.
+
+
+Add Swapspace
+```
+sudo fallocate -l 2G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+```
+
+```
+sudo vim /etc/fstab
+/swapfile swap swap defaults 0 0
+```
+
+```
+sudo swapon --show
+```
+
+Install core software
+```
+sudo apt update
+sudo apt install curl git zip unzip
+sudo apt install apache2
+sudo apt install php libapache2-mod-php php-mysql php-cli php-zip php-xml php-xmlrpc php-mbstring php-curl php-gd php-soap php-intl
+sudo apt install npm
+```
+
+```
+sudo a2enmod rewrite
+sudo vim /etc/apache2/sites-available/design.sparro.co.conf
+```
+
+```
+<Directory /var/www/design.sparro.co/>
+    AllowOverride All
+</Directory>
+
+<VirtualHost *:80>
+        ServerAdmin hello@sparro.co
+        ServerName design.sparro.co
+        ServerAlias design.sparro.co
+        DocumentRoot /var/www/design.sparro.co
+</VirtualHost>
+```
