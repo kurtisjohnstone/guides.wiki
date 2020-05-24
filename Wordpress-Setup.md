@@ -32,6 +32,7 @@ sudo a2enmod rewrite
 sudo vim /etc/apache2/sites-available/design.sparro.co.conf
 ```
 
+Setup domain
 ```
 <Directory /var/www/design.sparro.co/>
     AllowOverride All
@@ -43,4 +44,31 @@ sudo vim /etc/apache2/sites-available/design.sparro.co.conf
         ServerAlias design.sparro.co
         DocumentRoot /var/www/design.sparro.co
 </VirtualHost>
+```
+
+Download wordpress
+```
+cd /tmp
+curl -O https://wordpress.org/latest.tar.gz
+tar xzvf latest.tar.gz
+```
+
+Add .htaccess
+```
+touch /tmp/wordpress/.htaccess
+```
+
+Add config file
+```
+cp /tmp/wordpress/wp-config-sample.php /tmp/wordpress/wp-config.php
+```
+
+Add upgrade directory
+```
+mkdir /tmp/wordpress/wp-content/upgrade
+```
+
+Copy wordpress to apache directory
+```
+sudo cp -a /tmp/wordpress/. /var/www/design.sparro.co
 ```
