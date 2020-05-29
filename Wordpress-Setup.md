@@ -72,3 +72,8 @@ Copy wordpress to apache directory
 ```
 sudo cp -a /tmp/wordpress/. /var/www/design.sparro.co
 ```
+
+Enable the website
+```
+a2ensite design.sparro.co
+```
