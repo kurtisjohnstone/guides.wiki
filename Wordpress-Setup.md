@@ -75,5 +75,5 @@ sudo cp -a /tmp/wordpress/. /var/www/design.sparro.co
 
 Enable the website
 ```
-a2ensite design.sparro.co
+sudo a2ensite design.sparro.co
 ```
