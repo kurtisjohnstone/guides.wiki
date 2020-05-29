@@ -77,3 +77,8 @@ Enable the website
 ```
 sudo a2ensite design.sparro.co
 ```
+
+Change permissions of storage directory
+```
+sudo chmod -R 775 /var/www/design.sparro.co/wp-content/uploads/
+```
