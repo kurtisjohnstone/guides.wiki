@@ -66,6 +66,7 @@ cp /tmp/wordpress/wp-config-sample.php /tmp/wordpress/wp-config.php
 Add upgrade directory
 ```
 mkdir /tmp/wordpress/wp-content/upgrade
+mkdir /tmp/wordpress/wp-content/uploads
 ```
 
 Copy wordpress to apache directory
