@@ -83,3 +83,18 @@ Change permissions of storage directory
 ```
 sudo chmod -R 775 /var/www/design.sparro.co/wp-content/uploads/
 ```
+
+Set `wp-config.php` varibles
+```
+define('DB_NAME', 'wordpress');
+
+/** MySQL database username */
+define('DB_USER', 'wordpressuser');
+
+/** MySQL database password */
+define('DB_PASSWORD', 'password');
+
+. . .
+
+define('FS_METHOD', 'direct');
+```
