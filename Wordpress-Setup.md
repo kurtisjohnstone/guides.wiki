@@ -27,6 +27,14 @@ sudo apt install php libapache2-mod-php php-mysql php-cli php-zip php-xml php-xm
 sudo apt install npm
 ```
 
+Update npm and node to latest version
+```
+sudo npm install npm@latest -g
+sudo npm install -g n
+sudo n lts
+```
+
+
 ```
 sudo a2enmod rewrite
 sudo vim /etc/apache2/sites-available/design.sparro.co.conf
