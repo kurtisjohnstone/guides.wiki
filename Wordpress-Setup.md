@@ -67,7 +67,7 @@ Add upgrade directory
 ```
 mkdir /tmp/wordpress/wp-content/upgrade
 mkdir /tmp/wordpress/wp-content/uploads
-mkdir /tmp/wordpress/wp-content/plugin
+mkdir /tmp/wordpress/wp-content/plugins
 ```
 
 Copy wordpress to apache directory
