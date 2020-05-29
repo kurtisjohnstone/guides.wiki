@@ -67,6 +67,7 @@ Add upgrade directory
 ```
 mkdir /tmp/wordpress/wp-content/upgrade
 mkdir /tmp/wordpress/wp-content/uploads
+mkdir /tmp/wordpress/wp-content/plugin
 ```
 
 Copy wordpress to apache directory
@@ -81,10 +82,11 @@ sudo a2ensite design.sparro.co
 
 Change permissions of storage directory
 ```
+sudo chmod -R 775 /var/www/design.sparro.co/wp-content/plugins/
 sudo chmod -R 775 /var/www/design.sparro.co/wp-content/uploads/
 ```
 
-Set `wp-config.php` varibles
+Set `wp-config.php` variables
 ```
 define('DB_NAME', 'wordpress');
 
