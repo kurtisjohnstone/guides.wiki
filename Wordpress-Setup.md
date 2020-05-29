@@ -80,10 +80,9 @@ Enable the website
 sudo a2ensite design.sparro.co
 ```
 
-Change permissions of storage directory
+Change permissions of content directory
 ```
-sudo chmod -R 775 /var/www/design.sparro.co/wp-content/plugins/
-sudo chmod -R 775 /var/www/design.sparro.co/wp-content/uploads/
+sudo chmod -R 775 /var/www/design.sparro.co/wp-content/
 ```
 
 Set `wp-config.php` variables
