@@ -89,8 +89,8 @@ Set values to:
 ```
 
 ```
-a2dissite 000-default.conf
-a2ensite sparro.co.conf
+sudo a2dissite 000-default.conf
+sudo a2ensite sparro.co.conf
 
 
 sudo a2enmod rewrite
