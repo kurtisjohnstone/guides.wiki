@@ -41,11 +41,9 @@ sudo rm composer-setup.php
 
 ```
 vim ~/.bashrc
-export PATH="$PATH:$HOME/.composer/vendor/bin"
-
+export PATH="$PATH:$HOME/.config/composer/vendor/bin"
+source ~/.bashrc
 ```
-
-Restart console session: `logout`
 
 
 ```
