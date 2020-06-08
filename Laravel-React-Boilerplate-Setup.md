@@ -1,4 +1,4 @@
-# This guide is designed for Ubuntu 20.X
+### This guide is designed for Ubuntu 20.X
 
 Set console to use UTF-8 encoding on windows.
 
