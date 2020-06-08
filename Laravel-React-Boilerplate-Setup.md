@@ -67,25 +67,21 @@ sudo chmod -R 775 /var/www/storage
 
 Edit site config:
 ```
-cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/sparro.co.conf
 sudo vim /etc/apache2/sites-available/sparro.co.conf
 ```
-Change values to:
-```
-ServerAdmin hello@sparro.co
-ServerName sparro.co
-ServerAlias sparro.co
-DocumentRoot /var/www/sparro.co/public
-```
 
-Edit apache config:
+Set values to:
 ```
-cd /etc/apache2
-sudo vim apache2.conf
-```
-Add new directory for laravel:
-```
-<Directory /var/www/public>
+<VirtualHost *:80>
+        ServerAdmin hello@sparro.co
+        ServerName sparro.co
+        ServerAlias sparro.co
+        DocumentRoot /var/www/sparro.co/public
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+
+<Directory /var/www/sparro.co/public>
         Options Indexes FollowSymLinks
         AllowOverride All
         Require all granted
@@ -93,6 +89,10 @@ Add new directory for laravel:
 ```
 
 ```
+a2dissite 000-default.conf
+a2ensite sparro.co.conf
+
+
 sudo a2enmod rewrite
 sudo service apache2 restart
 ```
