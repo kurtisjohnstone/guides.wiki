@@ -60,17 +60,22 @@ laravel new
 sudo usermod -a -G www-data $USER
 sudo chgrp -R www-data /var/www
 sudo chmod -R 775 /var/www/storage
-sudo setfacl -d -R -m u:$USER:rwx,g:www-data:rwx,o:rx /var/www
 ```
+
+
+
 
 Edit site config:
 ```
-cd /etc/apache2/sites-available
-sudo vim 000-default.conf
+cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/sparro.co.conf
+sudo vim /etc/apache2/sites-available/sparro.co.conf
 ```
-Change document route to:
+Change values to:
 ```
-DocumentRoot /var/www/public
+ServerAdmin hello@sparro.co
+ServerName sparro.co
+ServerAlias sparro.co
+DocumentRoot /var/www/sparro.co/public
 ```
 
 Edit apache config:
