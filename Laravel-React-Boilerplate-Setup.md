@@ -49,7 +49,7 @@ source ~/.bashrc
 
 
 ```
-sudo composer global require laravel/installer
+composer global require laravel/installer
 sudo chmod -R 777 /var/www
 cd /var/www
 sudo rm -rf html
