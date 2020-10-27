@@ -1,6 +1,6 @@
 Install Certbot
 ```
-sudo apt install certbot python-certbot-apache
+sudo apt install certbot python3-certbot-apache
 ```
 
 Setup Certbot with domain
