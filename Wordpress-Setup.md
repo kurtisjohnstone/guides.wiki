@@ -29,20 +29,20 @@ sudo apt install php libapache2-mod-php php-mysql php-cli php-zip php-xml php-xm
 
 ```
 sudo a2enmod rewrite
-sudo vim /etc/apache2/sites-available/design.sparro.co.conf
+sudo vim /etc/apache2/sites-available/sparro.co.conf
 ```
 
 Setup domain
 ```
-<Directory /var/www/design.sparro.co/>
+<Directory /var/www/sparro.co/>
     AllowOverride All
 </Directory>
 
 <VirtualHost *:80>
         ServerAdmin hello@sparro.co
-        ServerName design.sparro.co
-        ServerAlias design.sparro.co
-        DocumentRoot /var/www/design.sparro.co
+        ServerName sparro.co
+        ServerAlias sparro.co
+        DocumentRoot /var/www/sparro.co
 </VirtualHost>
 ```
 
@@ -72,7 +72,7 @@ mkdir /tmp/wordpress/wp-content/plugins
 
 Copy wordpress to apache directory
 ```
-sudo cp -a /tmp/wordpress/. /var/www/design.sparro.co
+sudo cp -a /tmp/wordpress/. /var/www/sparro.co
 ```
 
 Enable the website
@@ -80,9 +80,9 @@ Enable the website
 sudo a2ensite design.sparro.co
 ```
 
-Change permissions of content directory
+Change permissions of wordpress directory
 ```
-sudo chmod -R 775 /var/www/design.sparro.co/wp-content/
+sudo chmod -R 777 /var/www/sparro.co/
 ```
 
 Set `wp-config.php` variables
