@@ -23,7 +23,8 @@ Install core software
 sudo apt update
 sudo apt install curl git zip unzip
 sudo apt install apache2
-sudo apt install php libapache2-mod-php php-mysql php-cli php-zip php-xml php-xmlrpc php-mbstring php-curl php-gd php-soap php-intl
+sudo apt install imagemagick
+sudo apt install php libapache2-mod-php php-mysql php-cli php-zip php-xml php-xmlrpc php-mbstring php-curl php-gd php-soap php-intl php-imagick
 sudo apt install npm
 ```
 
