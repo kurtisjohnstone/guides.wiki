@@ -77,7 +77,7 @@ sudo cp -a /tmp/wordpress/. /var/www/sparro.co
 
 Enable the website
 ```
-sudo a2ensite design.sparro.co
+sudo a2ensite sparro.co
 ```
 
 Change permissions of wordpress directory
