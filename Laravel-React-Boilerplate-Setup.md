@@ -30,6 +30,12 @@ sudo apt install php libapache2-mod-php php-mysql php-cli php-zip php-xml php-mb
 sudo apt install npm
 ```
 
+Update node.js
+```
+curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
 ```
 cd ~
 curl -sS https://getcomposer.org/installer -o composer-setup.php
